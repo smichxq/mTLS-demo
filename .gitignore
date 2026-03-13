@@ -1,0 +1,15 @@
+# Rust build files
+/target/
+
+# Cargo files
+**/Cargo.lock
+
+# IDE files
+.idea/
+.vscode/
+
+# Other
+*.rs.bk
+*.log
+.DS_Store
+*.swp
